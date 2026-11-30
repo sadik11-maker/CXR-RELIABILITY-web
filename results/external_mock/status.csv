@@ -1,0 +1,6 @@
+dataset,folder,present,loaded,images,boxes,classes_scored
+vindr,external/vindr_cxr,True,True,300,81,8
+chexpert,external/chexpert,False,False,0,0,0
+mimic,external/mimic_cxr,False,False,0,0,0
+mscxr,external/ms_cxr,False,False,0,0,0
+padchest,external/padchest,False,False,0,0,0

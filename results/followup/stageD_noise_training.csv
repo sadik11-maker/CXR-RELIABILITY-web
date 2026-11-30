@@ -1,0 +1,16 @@
+label,condition,AUC_orig_test,AUC_clean_test,diff_vs_A_clean,diff_seed_sd,mean_prob_on_test_sneg,n_test_sneg,ens_diff_ci_lo,ens_diff_ci_hi
+Cardiomegaly,A_baseline,0.7823,0.8134,0.0,0.0,0.0709,103,,
+Cardiomegaly,B_mask_flagged,0.7628,0.7991,-0.0143,0.0023,0.0489,103,-0.0248,-0.0042
+Cardiomegaly,C_flipneg_maskpos,0.7672,0.803,-0.0104,0.0018,0.055,103,-0.0192,-0.0018
+Fibrosis,A_baseline,0.7607,0.7846,0.0,0.0,0.0932,19,,
+Fibrosis,B_mask_flagged,0.7584,0.7909,0.0063,0.0016,0.0729,19,-0.001,0.0139
+Fibrosis,C_flipneg_maskpos,0.7579,0.7891,0.0045,0.001,0.0744,19,-0.0024,0.0114
+Pleural_Thickening,A_baseline,0.7131,0.7451,0.0,0.0,0.0812,98,,
+Pleural_Thickening,B_mask_flagged,0.6989,0.738,-0.0071,0.0009,0.0543,98,-0.0164,0.0026
+Pleural_Thickening,C_flipneg_maskpos,0.7016,0.7394,-0.0057,0.0009,0.0593,98,-0.0163,0.0034
+Hernia,A_baseline,0.846,0.859,0.0,0.0,0.0122,8,,
+Hernia,B_mask_flagged,0.8484,0.8647,0.0057,0.0035,0.0103,8,-0.0016,0.0135
+Hernia,C_flipneg_maskpos,0.8496,0.8649,0.006,0.0043,0.0101,8,-0.002,0.0152
+Emphysema,A_baseline,0.8325,0.8478,0.0,0.0,0.1525,112,,
+Emphysema,B_mask_flagged,0.8278,0.845,-0.0027,0.0008,0.1378,112,-0.0069,0.0015
+Emphysema,C_flipneg_maskpos,0.8294,0.8463,-0.0015,0.001,0.1517,112,-0.006,0.0027

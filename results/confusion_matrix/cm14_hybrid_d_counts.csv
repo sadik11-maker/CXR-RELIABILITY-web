@@ -1,0 +1,15 @@
+,Atelectasis,Cardiomegaly,Effusion,Infiltration,Mass,Nodule,Pneumonia,Pneumothorax,Consolidation,Edema,Emphysema,Fibrosis,Pleural_Thickening,Hernia
+Atelectasis,1788,58,310,760,38,29,3,177,0,0,55,27,30,3
+Cardiomegaly,69,388,166,411,4,3,0,9,0,0,10,5,1,2
+Effusion,150,67,3545,618,27,17,3,152,0,0,44,10,23,1
+Infiltration,323,101,179,4788,64,182,93,223,4,3,43,58,50,1
+Mass,94,14,338,490,483,55,0,163,2,0,43,25,41,0
+Nodule,102,15,250,615,35,365,1,146,0,0,18,42,33,1
+Pneumonia,24,16,70,126,9,10,271,12,0,0,5,5,7,0
+Pneumothorax,136,8,299,577,38,34,0,1473,0,0,44,17,39,0
+Consolidation,136,22,243,534,27,20,0,78,715,0,16,6,18,0
+Edema,24,21,151,462,6,7,0,4,0,243,4,0,3,0
+Emphysema,79,11,114,205,17,9,0,126,0,0,486,15,31,0
+Fibrosis,41,19,76,160,10,21,0,40,0,0,0,43,24,1
+Pleural_Thickening,60,19,215,323,16,22,1,66,0,0,18,22,381,0
+Hernia,13,4,16,31,0,2,0,0,0,0,4,10,4,2

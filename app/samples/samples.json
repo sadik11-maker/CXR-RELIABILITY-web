@@ -1,0 +1,179 @@
+[
+ {
+  "file": "atelectasis_00027094_003.png",
+  "image": "00027094_003.png",
+  "finding": "Atelectasis",
+  "ground_truth": [
+   "Atelectasis",
+   "Infiltration"
+  ],
+  "size": [
+   2992,
+   2991
+  ],
+  "boxes": [
+   {
+    "finding": "Atelectasis",
+    "x": 769.627118644068,
+    "y": 561.120911679025,
+    "w": 152.949152542373,
+    "h": 151.864406779661
+   }
+  ]
+ },
+ {
+  "file": "cardiomegaly_00016606_000.png",
+  "image": "00016606_000.png",
+  "finding": "Cardiomegaly",
+  "ground_truth": [
+   "Cardiomegaly"
+  ],
+  "size": [
+   2894,
+   2981
+  ],
+  "boxes": [
+   {
+    "finding": "Cardiomegaly",
+    "x": 367.339682539683,
+    "y": 424.77037037037,
+    "w": 487.619047619048,
+    "h": 379.259259259259
+   }
+  ]
+ },
+ {
+  "file": "effusion_00018427_011.png",
+  "image": "00018427_011.png",
+  "finding": "Effusion",
+  "ground_truth": [
+   "Effusion"
+  ],
+  "size": [
+   2500,
+   2048
+  ],
+  "boxes": [
+   {
+    "finding": "Effusion",
+    "x": 595.626666666667,
+    "y": 686.402378472222,
+    "w": 303.786666666667,
+    "h": 101.262222222222
+   }
+  ]
+ },
+ {
+  "file": "infiltration_00013106_000.png",
+  "image": "00013106_000.png",
+  "finding": "Infiltration",
+  "ground_truth": [
+   "Infiltration",
+   "Mass"
+  ],
+  "size": [
+   2500,
+   2048
+  ],
+  "boxes": [
+   {
+    "finding": "Infiltration",
+    "x": 637.155555555556,
+    "y": 399.847619047619,
+    "w": 236.224338624339,
+    "h": 472.448677248677
+   }
+  ]
+ },
+ {
+  "file": "mass_00012376_011.png",
+  "image": "00012376_011.png",
+  "finding": "Mass",
+  "ground_truth": [
+   "Nodule",
+   "Pleural_Thickening",
+   "Mass"
+  ],
+  "size": [
+   2992,
+   2991
+  ],
+  "boxes": [
+   {
+    "finding": "Mass",
+    "x": 770.438095238095,
+    "y": 480.033862433862,
+    "w": 74.768253968254,
+    "h": 78.0190476190476
+   }
+  ]
+ },
+ {
+  "file": "nodule_00002290_001.png",
+  "image": "00002290_001.png",
+  "finding": "Nodule",
+  "ground_truth": [
+   "Infiltration",
+   "Nodule"
+  ],
+  "size": [
+   2690,
+   2843
+  ],
+  "boxes": [
+   {
+    "finding": "Nodule",
+    "x": 260.063492063492,
+    "y": 717.341798941799,
+    "w": 63.9322751322751,
+    "h": 47.6783068783069
+   }
+  ]
+ },
+ {
+  "file": "pneumonia_00003528_024.png",
+  "image": "00003528_024.png",
+  "finding": "Pneumonia",
+  "ground_truth": [
+   "Atelectasis",
+   "Pneumonia"
+  ],
+  "size": [
+   2500,
+   2048
+  ],
+  "boxes": [
+   {
+    "finding": "Pneumonia",
+    "x": 644.740740740741,
+    "y": 308.825396825397,
+    "w": 185.295238095238,
+    "h": 354.336507936508
+   }
+  ]
+ },
+ {
+  "file": "pneumothorax_00001248_038.png",
+  "image": "00001248_038.png",
+  "finding": "Pneumothorax",
+  "ground_truth": [
+   "Atelectasis",
+   "Effusion",
+   "Infiltration",
+   "Pneumothorax"
+  ],
+  "size": [
+   2992,
+   2991
+  ],
+  "boxes": [
+   {
+    "finding": "Pneumothorax",
+    "x": 567.805291005291,
+    "y": 94.2730158730159,
+    "w": 253.561904761905,
+    "h": 167.957671957672
+   }
+  ]
+ }
+]

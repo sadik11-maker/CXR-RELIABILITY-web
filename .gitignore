@@ -1,0 +1,38 @@
+﻿# Git backups
+.git_corrupt/
+.git_corrupt_backup_2/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# ML model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Datasets and cache
+cache/
+data/
+external/
+runs/
+logs/
+
+# Temporary files
+.ipynb_checkpoints/
+*.log
+.DS_Store
+Thumbs.db

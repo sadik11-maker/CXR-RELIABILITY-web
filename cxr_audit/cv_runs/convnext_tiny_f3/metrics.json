@@ -1,0 +1,84 @@
+{
+  "name": "convnext_tiny_f3",
+  "arch": "convnext_tiny",
+  "fold": 3,
+  "params_M": 27.830894,
+  "peak_vram_gb": 1.517371392,
+  "train_seconds": 1240.6500248908997,
+  "best_epoch": 3,
+  "epochs_run": 6,
+  "fold_oof_macro_auc": 0.8300651873229604,
+  "fold_test_macro_auc": 0.8070521038657458,
+  "infer_img_per_s": 867.8143138080394,
+  "oof_auc": {
+    "Atelectasis": 0.8286379782000655,
+    "Cardiomegaly": 0.9072952041643486,
+    "Effusion": 0.8961711095651517,
+    "Infiltration": 0.716908657072419,
+    "Mass": 0.8353621135727688,
+    "Nodule": 0.7550227516153671,
+    "Pneumonia": 0.760512306739382,
+    "Pneumothorax": 0.8445207146798795,
+    "Consolidation": 0.8036623611107434,
+    "Edema": 0.9108817330003365,
+    "Emphysema": 0.9070786286644044,
+    "Fibrosis": 0.8135610726653004,
+    "Pleural_Thickening": 0.8039198728302621,
+    "Hernia": 0.8373781186410159
+  },
+  "test_auc": {
+    "Atelectasis": 0.7770130297830841,
+    "Cardiomegaly": 0.8880365330798276,
+    "Effusion": 0.8253226814171294,
+    "Infiltration": 0.6973333872969528,
+    "Mass": 0.814133625680345,
+    "Nodule": 0.7423873187140118,
+    "Pneumonia": 0.7229445477109028,
+    "Pneumothorax": 0.8431127903125079,
+    "Consolidation": 0.7497935564207673,
+    "Edema": 0.8468594612124691,
+    "Emphysema": 0.9119114588195755,
+    "Fibrosis": 0.8232122411645755,
+    "Pleural_Thickening": 0.7702901631161134,
+    "Hernia": 0.8863786593921777
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.14468998116529183,
+      "es_macro_auc": 0.8235909723258346,
+      "seconds": 206.64377665519714
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.13160073950447118,
+      "es_macro_auc": 0.8277057158762123,
+      "seconds": 206.34826755523682
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.12533866305525737,
+      "es_macro_auc": 0.8429376578640791,
+      "seconds": 206.85034489631653
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.11867977814589716,
+      "es_macro_auc": 0.8381351701160862,
+      "seconds": 206.40448832511902
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.11050084070184117,
+      "es_macro_auc": 0.8410358687976759,
+      "seconds": 207.3180205821991
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.10003922076986786,
+      "es_macro_auc": 0.8360360250752138,
+      "seconds": 207.08512687683105
+    }
+  ],
+  "smoke": false
+}

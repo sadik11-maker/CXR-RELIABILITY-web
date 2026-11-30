@@ -1,0 +1,12 @@
+gradio>=6
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+scikit-image
+scipy
+matplotlib
+tqdm
+opencv-python-headless
+pillow

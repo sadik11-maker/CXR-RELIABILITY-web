@@ -1,0 +1,48 @@
+dataset,external_label,nih_classes,unified,included,note
+vindr,Atelectasis,Atelectasis,Atelectasis,True,
+chexpert,Atelectasis,Atelectasis,Atelectasis,True,
+mimic,Atelectasis,Atelectasis,Atelectasis,True,
+padchest,atelectasis,Atelectasis,Atelectasis,True,
+vindr,Cardiomegaly,Cardiomegaly,Cardiomegaly,True,
+chexpert,Cardiomegaly,Cardiomegaly,Cardiomegaly,True,
+mimic,Cardiomegaly,Cardiomegaly,Cardiomegaly,True,
+padchest,cardiomegaly,Cardiomegaly,Cardiomegaly,True,
+vindr,Consolidation,Consolidation,Consolidation,True,
+chexpert,Consolidation,Consolidation,Consolidation,True,
+mimic,Consolidation,Consolidation,Consolidation,True,
+padchest,consolidation,Consolidation,Consolidation,True,
+vindr,Pleural effusion,Effusion,Effusion,True,
+chexpert,Pleural Effusion,Effusion,Effusion,True,
+mimic,Pleural Effusion,Effusion,Effusion,True,
+padchest,pleural effusion,Effusion,Effusion,True,
+vindr,Pneumothorax,Pneumothorax,Pneumothorax,True,
+chexpert,Pneumothorax,Pneumothorax,Pneumothorax,True,
+mimic,Pneumothorax,Pneumothorax,Pneumothorax,True,
+padchest,pneumothorax,Pneumothorax,Pneumothorax,True,
+vindr,Pleural thickening,Pleural_Thickening,Pleural_Thickening,True,
+padchest,pleural thickening,Pleural_Thickening,Pleural_Thickening,True,
+vindr,Pulmonary fibrosis,Fibrosis,Fibrosis,True,
+padchest,pulmonary fibrosis,Fibrosis,Fibrosis,True,
+vindr,Nodule/Mass,Nodule+Mass,Nodule/Mass,True,merged: larger of the two NIH scores
+padchest,nodule | mass,Nodule+Mass,Nodule/Mass,True,merged: larger of the two NIH scores
+chexpert,Edema,Edema,Edema,True,
+mimic,Edema,Edema,Edema,True,
+padchest,pulmonary edema,Edema,Edema,True,
+chexpert,Pneumonia,Pneumonia,Pneumonia,True,
+mimic,Pneumonia,Pneumonia,Pneumonia,True,
+padchest,pneumonia,Pneumonia,Pneumonia,True,
+vindr,(none),Infiltration,-,False,"no equivalent label; NIH Infiltration is a vague, noisy label"
+vindr,(none),Emphysema,-,False,no equivalent label
+vindr,(none),Hernia,-,False,no equivalent label
+chexpert,(none),Infiltration,-,False,"no equivalent label; NIH Infiltration is a vague, noisy label"
+chexpert,(none),Emphysema,-,False,no equivalent label
+chexpert,(none),Hernia,-,False,no equivalent label
+mimic,(none),Infiltration,-,False,"no equivalent label; NIH Infiltration is a vague, noisy label"
+mimic,(none),Emphysema,-,False,no equivalent label
+mimic,(none),Hernia,-,False,no equivalent label
+padchest,(none),Infiltration,-,False,"no equivalent label; NIH Infiltration is a vague, noisy label"
+padchest,(none),Emphysema,-,False,no equivalent label
+padchest,(none),Hernia,-,False,no equivalent label
+vindr,(none),Edema,-,False,not a VinDr-CXR label
+vindr,(none),Pneumonia,-,False,not a VinDr-CXR label
+mimic/chexpert,"Lung Opacity, Lung Lesion, Fracture, ...",-,-,False,no genuine NIH counterpart

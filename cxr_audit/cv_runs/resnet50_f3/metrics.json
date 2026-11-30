@@ -1,0 +1,96 @@
+{
+  "name": "resnet50_f3",
+  "arch": "resnet50",
+  "fold": 3,
+  "params_M": 23.536718,
+  "peak_vram_gb": 1.163676672,
+  "train_seconds": 1348.5570902824402,
+  "best_epoch": 5,
+  "epochs_run": 8,
+  "fold_oof_macro_auc": 0.8234608725884253,
+  "fold_test_macro_auc": 0.7930436282267266,
+  "infer_img_per_s": 1081.9926105142624,
+  "oof_auc": {
+    "Atelectasis": 0.8206913896580251,
+    "Cardiomegaly": 0.902396661271739,
+    "Effusion": 0.8885458863696689,
+    "Infiltration": 0.7025869477898559,
+    "Mass": 0.8318562052172581,
+    "Nodule": 0.743503643377686,
+    "Pneumonia": 0.7571029291900425,
+    "Pneumothorax": 0.839010997561212,
+    "Consolidation": 0.7978693190091307,
+    "Edema": 0.8888324299909666,
+    "Emphysema": 0.8964389352215232,
+    "Fibrosis": 0.7994274624496474,
+    "Pleural_Thickening": 0.805333196866814,
+    "Hernia": 0.8548562122643839
+  },
+  "test_auc": {
+    "Atelectasis": 0.7631702984761014,
+    "Cardiomegaly": 0.8699479244216901,
+    "Effusion": 0.8208870439961242,
+    "Infiltration": 0.692891672742753,
+    "Mass": 0.809478753659336,
+    "Nodule": 0.7367238546026031,
+    "Pneumonia": 0.6980740985413882,
+    "Pneumothorax": 0.8534297921284544,
+    "Consolidation": 0.7311069194456434,
+    "Edema": 0.8108192033447426,
+    "Emphysema": 0.8984096009858654,
+    "Fibrosis": 0.8172994947792023,
+    "Pleural_Thickening": 0.7709356678063504,
+    "Hernia": 0.8294364702439184
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.1486529822973866,
+      "es_macro_auc": 0.7922984961645484,
+      "seconds": 165.2169361114502
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1347792085244994,
+      "es_macro_auc": 0.8092125473233233,
+      "seconds": 166.10229349136353
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.12907701080697204,
+      "es_macro_auc": 0.8249704342675338,
+      "seconds": 170.2373492717743
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.12384944943955599,
+      "es_macro_auc": 0.824138488323878,
+      "seconds": 169.5437741279602
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.11824158379866809,
+      "es_macro_auc": 0.8277111590330216,
+      "seconds": 169.18533396720886
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.11160963209107184,
+      "es_macro_auc": 0.8237116160888475,
+      "seconds": 169.19835376739502
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.1039892291263625,
+      "es_macro_auc": 0.817057032918543,
+      "seconds": 169.17943954467773
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0968023462979917,
+      "es_macro_auc": 0.8110072587926848,
+      "seconds": 169.89361000061035
+    }
+  ],
+  "smoke": false
+}
