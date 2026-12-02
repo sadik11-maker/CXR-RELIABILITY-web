@@ -50,7 +50,9 @@ Git; put the four seed-0 `best.pt` files into a private ZIP and set
 `CXR_MODEL_ARCHIVE_URL` to its private download URL. Include the three-seed
 `metrics.json` files in the same ZIP to populate the results pages. The Render
 service downloads artifacts to its persistent disk at startup. Without the
-archive, it starts but keeps inference disabled.
+archive, it starts but keeps inference disabled. Create the expected archive with
+`python chest_xray_platform_code/backend/package_model_artifacts.py`; the default
+output is `external/cxr_model_artifacts.zip` and is intentionally git-ignored.
 
 ## Medical/research notice
 This is a research demonstration, not a medical device. Outputs must not be used for diagnosis, treatment, or clinical decisions. An X-ray should be interpreted by a qualified radiologist.
