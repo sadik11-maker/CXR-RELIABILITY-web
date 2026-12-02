@@ -1,23 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Link from "next/link";
+import NavLinks from "./nav-links";
+import { ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "CXR Reliability Audit",
   description: "Research platform for chest X-ray model reliability analysis",
 };
-
-const links = [
-  ["Overview", "/"],
-  ["Dashboard", "/dashboard"],
-  ["X-ray Analysis", "/analyze"],
-  ["Model Comparison", "/compare"],
-  ["Explainability", "/explainability"],
-  ["Calibration", "/calibration"],
-  ["Shortcut Audit", "/shortcuts"],
-  ["Research Results", "/research"],
-  ["About Project", "/about"],
-];
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
@@ -25,17 +14,15 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <div className="shell">
           <aside className="sidebar">
-            <div className="brand">CXR <span>RELIABILITY</span></div>
+            <a className="brand" href="/" aria-label="CXR Reliability home">CXR <span>RELIABILITY</span></a>
             <div className="navlabel">Research workspace</div>
-            <nav className="nav">
-              {links.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
-            </nav>
-            <div className="footer">NIH ChestX-ray14 research prototype<br/>Version 0.1</div>
+            <NavLinks />
+            <div className="footer">NIH ChestX-ray14<br />Research workspace · v0.1</div>
           </aside>
           <main className="main">
             <header className="topbar">
-              <span>Reliability Audit of Chest X-ray Models</span>
-              <span className="pill">Research prototype · Not for diagnosis</span>
+              <span>Reliability audit <span className="topbar-divider">/</span> Chest X-ray models</span>
+              <span className="pill"><ShieldCheck aria-hidden="true" size={13} /> Research only · Not for diagnosis</span>
             </header>
             {children}
           </main>

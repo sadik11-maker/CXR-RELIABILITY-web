@@ -1,20 +1,53 @@
 import Link from "next/link";
+import { ArrowRight, ChartNoAxesCombined, ScanEye, ShieldCheck } from "lucide-react";
+
+const features = [
+  { index: "01 / PERFORMANCE", title: "Compare model behavior", text: "Review measured validation and test performance across the audited CNNs.", icon: ChartNoAxesCombined },
+  { index: "02 / EXPLANATIONS", title: "Inspect model attention", text: "Explore Grad-CAM overlays and localization results from the reliability audit.", icon: ScanEye },
+  { index: "03 / RELIABILITY", title: "Look beyond one score", text: "Examine calibration, shortcut sensitivity, and known dataset limitations.", icon: ShieldCheck },
+];
 
 export default function Home() {
-  return <div className="content">
-    <div className="eyebrow">Machine learning · Deep learning · Reliability</div>
-    <h1>Beyond accuracy.<br/><span style={{color:"#45d6b5"}}>Measure reliability.</span></h1>
-    <p className="muted" style={{maxWidth:720}}>A research platform for auditing chest X-ray classification models through performance, calibration, explainability and shortcut analysis.</p>
-    <div className="grid">
-      <section className="card span-8">
-        <div className="eyebrow">Project workspace</div><h2 style={{marginTop:10}}>Explore the reliability audit</h2>
-        <p className="muted">Review model performance, inspect explainability methods and explore the experimental findings from your NIH ChestX-ray14 research.</p>
-        <Link className="btn" href="/dashboard" style={{display:"inline-block",marginTop:12}}>Open dashboard →</Link>
+  return (
+    <div className="content home">
+      <section className="hero">
+        <div className="hero-copy">
+          <div className="eyebrow">Chest X-ray · Model reliability research</div>
+          <h1>Measure what<br /><span>accuracy misses.</span></h1>
+          <p className="muted">An interactive research workspace for studying performance, calibration, explainability, and shortcut behavior in chest X-ray classification models.</p>
+          <div className="hero-actions">
+            <Link className="btn" href="/dashboard">Explore the audit <ArrowRight size={16} aria-hidden="true" /></Link>
+            <Link className="btn-secondary" href="/analyze">Open X-ray analysis</Link>
+          </div>
+        </div>
+        <div className="hero-visual" aria-hidden="true">
+          <div className="orbit">
+            <span className="orbit-tag one">PERFORMANCE</span>
+            <span className="orbit-tag two">CALIBRATION</span>
+            <span className="orbit-tag three">EXPLAINABILITY</span>
+            <div className="orbit-core">CXR / AI</div>
+          </div>
+        </div>
       </section>
-      <section className="card span-4"><div className="eyebrow">Dataset</div><div className="stat">ChestX-ray14</div><p className="muted">14 finding labels · Multi-label classification</p></section>
-      <section className="card span-6"><h2>Model analysis</h2><p className="muted">EfficientNet-B0, ResNet50, DenseNet121, ConvNeXt-Tiny and CNN–Transformer hybrid experiments.</p></section>
-      <section className="card span-6"><h2>Reliability analysis</h2><p className="muted">Calibration, CAM localization, shortcut sensitivity and distribution-shift analysis.</p></section>
-      <section className="span-12 warning">Research prototype only. Predictions and visual explanations are not medical advice and must not be used for diagnosis or treatment decisions.</section>
+
+      <div className="home-stats" aria-label="Study scope">
+        <div className="home-stat"><strong>14</strong><span>NIH findings</span></div>
+        <div className="home-stat"><strong>4</strong><span>Audited CNN models</span></div>
+        <div className="home-stat"><strong>3</strong><span>Training seeds</span></div>
+      </div>
+
+      <div className="grid home-features">
+        {features.map(({ index, title, text, icon: Icon }) => (
+          <section className="card span-4 feature-card" key={index}>
+            <span className="feature-index">{index}</span>
+            <h2><Icon size={17} aria-hidden="true" style={{ color: "var(--mint)", verticalAlign: "-3px", marginRight: 8 }} />{title}</h2>
+            <p className="muted">{text}</p>
+          </section>
+        ))}
+        <section className="warning span-12 prototype-note">
+          <div><strong>Research prototype only.</strong> This is not a medical device. Do not use model outputs for diagnosis or clinical decisions.</div>
+        </section>
+      </div>
     </div>
-  </div>;
+  );
 }
