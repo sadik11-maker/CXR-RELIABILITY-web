@@ -15,6 +15,11 @@ export async function getMetrics() {
   if (!response.ok) throw new Error("Could not load metrics");
   return response.json();
 }
+export async function getCalibration() {
+  const response = await fetch(`${API}/api/calibration`, { cache: "no-store" });
+  if (!response.ok) throw new Error("Could not load calibration results");
+  return response.json();
+}
 export async function submitPrediction(model: string, file: File) {
   const body = new FormData();
   body.append("model", model);
@@ -22,5 +27,16 @@ export async function submitPrediction(model: string, file: File) {
   const response = await fetch(`${API}/api/predict`, { method: "POST", body });
   const payload = await response.json();
   if (!response.ok) throw new Error(payload.detail || "Prediction failed");
+  return payload;
+}
+
+export async function submitExplain(model: string, finding: string, file: File) {
+  const body = new FormData();
+  body.append("model", model);
+  body.append("finding", finding);
+  body.append("file", file);
+  const response = await fetch(`${API}/api/explain`, { method: "POST", body });
+  const payload = await response.json();
+  if (!response.ok) throw new Error(payload.detail || "Grad-CAM request failed");
   return payload;
 }

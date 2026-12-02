@@ -35,7 +35,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <main className="main">
             <header className="topbar">
               <span>Reliability Audit of Chest X-ray Models</span>
-              <span className="pill">Research prototype</span>
+              <span className="pill">Research prototype · Not for diagnosis</span>
             </header>
             {children}
           </main>

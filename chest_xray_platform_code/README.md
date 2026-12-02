@@ -6,7 +6,7 @@ It does not modify `cache/`, `runs/`, `runs_v2/`, `data/`, `figures/`, or your n
 ## Architecture
 - `frontend/`: Next.js + TypeScript + Tailwind frontend (deploy to Vercel)
 - `backend/`: FastAPI backend (deploy separately on a Python-capable host)
-- Model inference is deliberately not fabricated. Until the trained checkpoint files and notebook model-loading code are connected, `/api/predict` returns HTTP 503.
+- The FastAPI API uses the notebook-derived inference pipeline in `../../app/`, calibrated seed-0 checkpoints from `runs/`, and the Grad-CAM implementation from `app/gradcam.py`.
 
 ## 1. Start the backend
 ```bash
@@ -29,19 +29,28 @@ npm run dev
 ```
 Open http://localhost:3000
 
-## 3. Connect your notebooks and trained models
-1. Keep your research notebooks and artifact folders in your existing project root.
-2. Copy the relevant model classes and preprocessing functions from your notebooks into `backend/model_adapter.py`.
-3. Set `CXR_PROJECT_ROOT` to the absolute path of your research project root.
-4. Update `MODEL_CHECKPOINTS` in `backend/model_adapter.py` to match your actual checkpoint layout.
-5. Implement `load_model()` and `predict_image()` using the exact preprocessing and checkpoint-loading code from your notebooks.
-6. Do not report fabricated probabilities. Test each architecture against notebook outputs before enabling inference.
+## 3. API routes
+- `GET /api/health`, `/api/models`, `/api/findings`, `/api/metrics`, `/api/calibration`
+- `POST /api/predict` for calibrated probabilities from a selected model or four-model ensemble
+- `POST /api/explain` for a selected-finding Grad-CAM overlay
 
-## 4. Vercel deployment
-Deploy only the `frontend/` directory as the Vercel project root.
-Set the environment variable:
-`NEXT_PUBLIC_API_BASE_URL=https://YOUR-BACKEND-DOMAIN`
-Deploy the FastAPI `backend/` separately and set its allowed frontend origin in `CORS_ORIGINS`.
+Only the four implemented CNNs and their ensemble are exposed. Hybrid models and DICOM uploads are not enabled in this app.
+
+## 4. Deploy
+
+### Vercel frontend
+Import the GitHub repository in Vercel and set **Root Directory** to
+`chest_xray_platform_code/frontend`. Set `NEXT_PUBLIC_API_BASE_URL` to the public
+Render service URL, then deploy.
+
+### Render API
+Create a Render Blueprint from the repository root using `render.yaml`. Set
+`CORS_ORIGINS` to the deployed Vercel origin. The model weights are excluded from
+Git; put the four seed-0 `best.pt` files into a private ZIP and set
+`CXR_MODEL_ARCHIVE_URL` to its private download URL. Include the three-seed
+`metrics.json` files in the same ZIP to populate the results pages. The Render
+service downloads artifacts to its persistent disk at startup. Without the
+archive, it starts but keeps inference disabled.
 
 ## Medical/research notice
 This is a research demonstration, not a medical device. Outputs must not be used for diagnosis, treatment, or clinical decisions. An X-ray should be interpreted by a qualified radiologist.

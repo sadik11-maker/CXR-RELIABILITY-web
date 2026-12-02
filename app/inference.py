@@ -1,5 +1,6 @@
 """Preprocessing, model loading, calibration and ensemble. Logic copied from Sadik.ipynb (cells 18, 38)."""
 import json
+import os
 from pathlib import Path
 
 import cv2
@@ -10,7 +11,7 @@ import torchvision.models as tvm
 
 APP = Path(__file__).resolve().parent
 ROOT = APP.parent
-RUNS = ROOT / "runs"
+RUNS = Path(os.getenv("CXR_RUNS_DIR", ROOT / "runs")).resolve()
 
 # From notebook cell 6 (do not reorder: this is the model's output order).
 CLASSES = ["Atelectasis", "Cardiomegaly", "Effusion", "Infiltration", "Mass", "Nodule",
